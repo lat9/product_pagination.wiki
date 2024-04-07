@@ -22,8 +22,15 @@ and optionally (via admin configuration) the previous/next navigation for these 
 *   `reviews`
 *   `specials`
 
-The updated display looks similar to TBD. Links to the first and last products in the category (or page groups for the "other" pages) are always displayed and you control the maximum number of links to be shown. When you hover over a link on a product-information page, the name of the product associated with that link is displayed by the browser.
+The updated display looks similar to
 
-There are optional (default: _false_) controls in your admin's _**Configuration :: Products Pagination**_ that enable you to display a page-select drop-down where your visitors can choose which page of the display to go to next and/or an item-count drop-down where your visitors can choose how many items to view per display page. These controls appear _only_ on the "Other pages to link".
+![image](https://github.com/lat9/product_pagination/assets/2685585/ba9abb78-b467-4fc5-a485-c09f5a9ae461)
+
+Links to the first and last products in the category (or page groups for the "other" pages) are always displayed and you control the maximum number of links to be shown. When you hover over a link on a product-information page, the name of the product associated with that link is displayed by the browser.
+
+There are optional (default: _false_) controls in your admin's _**Configuration :: Products Pagination**_ that enable you to display a page-select drop-down where your visitors can choose which page of the display to go to next and/or an item-count drop-down where your visitors can choose how many items to view per display page. These controls appear _only_ on the "Other pages to link" and look similar to
+
+![image](https://github.com/lat9/product_pagination/assets/2685585/96948331-e98b-49d7-b796-4f1afab06a80)
+
 
 Starting with v2.0.0, you also control whether the plugin's pagination links are active when your site is viewed by a _mobile_ device. To enable that handling, the plugin makes use of the **_presumed pre-existing_** file `/includes/classes/Mobile_Detect.php` and is also aware of the `layoutType` handling provided by Zen Cart 1.5.5's `responsive_classic` template.
