@@ -13,7 +13,7 @@ This plugin replaces the default previous/next navigation for your store’s pro
 and optionally (via admin configuration) the previous/next navigation for these other pages in your store:
 
 *   `account_history`
-*   `advanced_search_result`
+*   `search_result` (for Zen Cart versions prior to 1.5.8, known as `advanced_search_result`)
 *   `featured_products`
 *   `index` (a.k.a. the product listing page)
 *   `product_reviews`
