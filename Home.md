@@ -32,5 +32,4 @@ There are optional (default: _false_) controls in your admin's _**Configuration 
 
 ![image](https://github.com/lat9/product_pagination/assets/2685585/96948331-e98b-49d7-b796-4f1afab06a80)
 
-
-Starting with v2.0.0, you also control whether the plugin's pagination links are active when your site is viewed by a _mobile_ device. To enable that handling, the plugin makes use of the **_presumed pre-existing_** file `/includes/classes/Mobile_Detect.php` and is also aware of the `layoutType` handling provided by Zen Cart 1.5.5's `responsive_classic` template.
+Starting with v2.0.0, you also control whether the plugin's pagination links are active when your site is viewed by a _mobile_ device. To enable that handling, the plugin makes use of the **_presumed preexisting_** file `/includes/classes/Mobile_Detect.php` and is also aware of the `layoutType` handling provided by Zen Cart's `responsive_classic` template.
